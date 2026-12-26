@@ -24,7 +24,7 @@ For each query $(A,B,C)$, compute three products modulo a prime $p$.
 $$
 P_t(A,B,C)=\prod_{i=1}^A\prod_{j=1}^B\prod_{k=1}^C
 F(i,j,k)^{w_t(i,j,k)},\qquad
-F(i,j,k)=\frac{\operatorname{lcm}(i,j)}{\gcd(i,k)}.
+F(i,j,k)=\frac{\mathrm{lcm}(i,j)}{\gcd(i,k)}.
 $$
 
 | Type | Weight $w_t$ | Function | Key idea |
@@ -37,7 +37,7 @@ Write $X_d=\lfloor X/d\rfloor$ for any bound $X$. Since $A,B,C\le 10^5<p$, every
 
 ## Types 0 and 1 share the same decomposition
 
-Use $\operatorname{lcm}(i,j)\gcd(i,j)=ij$ to get
+Use $\mathrm{lcm}(i,j)\gcd(i,j)=ij$ to get
 
 $$
 F(i,j,k)=\frac{ij}{\gcd(i,j)\gcd(i,k)}.
@@ -163,7 +163,7 @@ Keep the fraction together here. Both its numerator and denominator scale by $d$
 
 $$
 F(du,dv,dw)=
-\frac{d\operatorname{lcm}(u,v)}{d\gcd(u,w)}
+\frac{d\,\mathrm{lcm}(u,v)}{d\gcd(u,w)}
 =F(u,v,w).
 $$
 
