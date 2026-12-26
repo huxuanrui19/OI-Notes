@@ -21,7 +21,7 @@ color: yellow
 | Geometry and contributions | fix a vertex and factor independent endpoint choices | [[luogu P6149]] |
 | Constructive algebra | derive a necessary-and-sufficient equality | [[luogu P10444]] |
 | Combinatorics | count constrained structures; simplify sums with identities | [[luogu P5014]], [[luogu P14636]] |
-| Number theory | gcd/lcm, divisor transforms, Möbius inversion | [[luogu P7486]], [[luogu P16222]] |
+| Number theory | gcd/lcm, divisor transforms, Möbius inversion | [[luogu P7486]], [[luogu P5518]], [[luogu P16222]] |
 | Euclidean structure | reverse additions into forced subtraction blocks | [[luogu P11841]] |
 | Modular arithmetic | compute counts and expectations modulo a prime | [[luogu P5014]], [[luogu P16222]] |
 | Bitwise construction | use prefix/suffix XOR invariants | [[luogu P8279]] |
@@ -37,6 +37,7 @@ color: yellow
 | [[luogu P10444]] | equal ranges reduce to a pair-sum equality | sorting, binary search |
 | [[luogu P5014]] | triangular coordinates and ballot counting | combinations, modular inverse |
 | [[luogu P14636]] | count greedy failures with Vandermonde's identity | sorting, two pointers, modular combinations |
+| [[luogu P5518]] | expand gcd factors with Möbius inversion and gcd exponents with Euler’s totient | prefix products, nested division blocking |
 | [[luogu P7486]] | Möbius product inversion | harmonic blocks, prefix rectangles |
 | [[luogu P16222]] | divisor filtering and inclusion-exclusion | trees, DSU, expectation |
 | [[luogu P11841]] | accelerated reverse Euclidean process | greedy |
