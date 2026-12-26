@@ -17,7 +17,7 @@ link: https://www.luogu.com.cn/problem/P5518
 
 # P5518 [MtOI2019] 幽灵乐团 / 莫比乌斯反演基础练习题
 
-[Problem statement](https://www.luogu.com.cn/problem/P5518) · [[Mathematics]] · Related problem [[luogu P7486]]
+[Problem statement](https://www.luogu.com.cn/problem/P5518) · [C++ source (P5518.cpp)](https://github.com/huxuanrui19/oi-code/blob/main/P5518/P5518.cpp) · [[Mathematics]] · Related problem [[luogu P7486]]
 
 For each query $(A,B,C)$, compute three products modulo a prime $p$.
 
